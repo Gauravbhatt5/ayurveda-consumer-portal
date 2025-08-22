@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+.backdrop-blur-custom {
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+}
